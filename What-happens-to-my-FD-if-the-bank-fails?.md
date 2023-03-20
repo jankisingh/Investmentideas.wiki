@@ -14,7 +14,7 @@ The government in its deposit scheme has provided some relief to the investors. 
 The bank depositors are not charged a fee for the deposit insurance introduced by the government. The insurance is covered by the Deposit Insurance and Credit Guarantee Corporation. But on the other hand, the bank does pay a premium for the deposit insurance. 
 In the process of liquidation of a bank, the deposit insurer has to pay the claim sum of each depositor up to Rs. 5 lakhs.
 
-**What happens to joint accounts?**
+## **What happens to joint accounts?**
 
 If any three or more individuals hold joint accounts in various bank branches in the order of X, Y, and Z. If the names are in the same order then the amount of insurance provided to these is Rs 5 lakhs in totality. But, if the names of the joint account holders are in different orders in the different bank accounts, then coverage of Rs. 15 lakhs is given for all three holders. 
 
